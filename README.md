@@ -35,13 +35,15 @@ A simulated US online retailer (about $90K/month revenue) arrived with three mon
 6. Posted month-end entries: depreciation, prepaid insurance, accrued payroll, loan split, COGS.
 7. Locked each closed period and produced the final reports.
 
-![Project workflow](screenshots/project_flow_diagram.png)
+<img width="1280" height="2080" alt="project_flow_diagram" src="https://github.com/user-attachments/assets/832008cc-103d-4e57-bac3-648571678a58" />
+
 
 ## Result
 
-![Net income before and after](screenshots/chart_net_income_before_after.png)
+<img width="850" height="510" alt="chart_net_income_before_after" src="https://github.com/user-attachments/assets/3f63f1af-e9aa-4cd9-b1e7-26b4fccc513b" />
 
-![November operating expenses](screenshots/chart_nov_opex_breakdown.png)
+<img width="1105" height="646" alt="chart_nov_opex_breakdown" src="https://github.com/user-attachments/assets/0de54385-5aba-450c-926e-f8619b4ff025" />
+
 
 - Cash, card and payables now agree to statements.
 - Hidden costs surfaced: $3,800 in processing fees and a $6,100 sales tax liability.
@@ -53,13 +55,18 @@ Previews generated from the sample data. Live QuickBooks Online / Xero screensho
 
 | Before | After |
 |---|---|
-| ![Before financials](screenshots/01_before_pl_bs_issues.png) | ![After P&L](screenshots/05_after_p01.png) |
+| <img width="935" height="1210" alt="01_before_pl_bs_issues" src="https://github.com/user-attachments/assets/a645a48a-7e34-4a6c-a1e0-ce9904a33733" />
+ | <img width="935" height="1210" alt="05_after_p01" src="https://github.com/user-attachments/assets/dfbf4bec-765e-4c30-bc15-b2b7c09b8482" />
+ |
 
-![Bank and card reconciliation](screenshots/02_bank_card_reconciliation.png)
+<img width="935" height="1210" alt="02_bank_card_reconciliation" src="https://github.com/user-attachments/assets/d8a1bcb4-5cd5-421e-a3b7-2981cf27ea4b" />
 
-![A/R and A/P aging](screenshots/03_ar_ap_aging.png)
 
-![Sales tax report](screenshots/04_sales_tax_report.png)
+<img width="935" height="1210" alt="03_ar_ap_aging" src="https://github.com/user-attachments/assets/a3ab302c-7223-4898-90f8-21342c661479" />
+
+
+<img width="935" height="1210" alt="04_sales_tax_report" src="https://github.com/user-attachments/assets/588404d7-29c7-43f4-b711-991d6e6f68f5" />
+
 
 ## Repository Guide
 
