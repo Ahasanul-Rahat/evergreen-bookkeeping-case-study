@@ -1,0 +1,37 @@
+doc_no,doc_date,customer,amount,sales_tax,terms,due_date,paid_date,status
+INV-2601,2026-09-20,Red Rock Trailworks,1363.45,0.00 (resale exempt),Net 30,2026-10-20,2026-10-21,Paid
+INV-2602,2026-09-11,Pinecrest Adventure Store,3813.48,0.00 (resale exempt),Net 30,2026-10-11,2026-10-19,Paid
+INV-2603,2026-09-15,Copper Canyon Co-op,3032.33,0.00 (resale exempt),Net 30,2026-10-15,2026-10-15,Paid
+INV-2604,2026-09-04,Timberline Supply,4151.79,0.00 (resale exempt),Net 30,2026-10-04,,Overdue
+INV-2605,2026-09-17,Lone Pine Provisions,4130.04,0.00 (resale exempt),Net 30,2026-10-17,2026-10-26,Paid
+INV-2606,2026-09-09,Granite State Camping,2872.90,0.00 (resale exempt),Net 30,2026-10-09,2026-10-07,Paid
+INV-2607,2026-09-12,Lone Pine Provisions,1447.81,0.00 (resale exempt),Net 30,2026-10-12,2026-10-15,Paid
+INV-2608,2026-09-14,Red Rock Trailworks,4977.19,0.00 (resale exempt),Net 30,2026-10-14,2026-10-22,Paid
+INV-2609,2026-09-23,Front Range Gear Shop,2621.36,0.00 (resale exempt),Net 30,2026-10-23,2026-10-22,Paid
+INV-2610,2026-09-25,Red Rock Trailworks,4639.33,0.00 (resale exempt),Net 30,2026-10-25,,Overdue
+INV-2611,2026-09-10,Summit Peak Sports,4501.94,0.00 (resale exempt),Net 30,2026-10-10,2026-10-12,Paid
+INV-2612,2026-09-19,Mesa Verde Outfitters,5082.73,0.00 (resale exempt),Net 30,2026-10-19,2026-10-27,Paid
+INV-2613,2026-10-11,High Plains Outdoors,2049.03,0.00 (resale exempt),Net 30,2026-11-10,2026-11-09,Paid
+INV-2614,2026-10-24,Ridgeline Outdoor Co,5487.69,0.00 (resale exempt),Net 30,2026-11-23,2026-11-23,Paid
+CM-0107,2026-10-20,Bluebird Trading Post,-1727.55,0.00 (resale exempt),Net 30,2026-11-19,,Applied to next invoice
+INV-2616,2026-10-05,Ridgeline Outdoor Co,3447.11,0.00 (resale exempt),Net 30,2026-11-04,2026-11-04,Paid
+INV-2617,2026-10-21,Copper Canyon Co-op,5385.24,0.00 (resale exempt),Net 30,2026-11-20,2026-11-23,Paid
+INV-2618,2026-10-01,Front Range Gear Shop,3026.51,0.00 (resale exempt),Net 30,2026-10-31,,Overdue
+INV-2619,2026-10-12,Bluebird Trading Post,2985.78,0.00 (resale exempt),Net 30,2026-11-11,2026-11-16,Paid
+INV-2620,2026-10-08,Pinecrest Adventure Store,4539.38,0.00 (resale exempt),Net 30,2026-11-07,2026-11-09,Paid
+INV-2621,2026-10-08,Timberline Supply,4532.10,0.00 (resale exempt),Net 30,2026-11-07,2026-11-10,Paid
+INV-2622,2026-10-18,Bluebird Trading Post,1322.19,0.00 (resale exempt),Net 30,2026-11-17,2026-11-24,Paid
+INV-2623,2026-10-18,Red Rock Trailworks,4140.13,0.00 (resale exempt),Net 30,2026-11-17,2026-11-19,Paid
+INV-2624,2026-10-09,Pinecrest Adventure Store,4582.40,0.00 (resale exempt),Net 30,2026-11-08,2026-11-16,Paid
+INV-2625,2026-11-01,Cascade Camp Supply,1271.36,0.00 (resale exempt),Net 30,2026-12-01,,Open - not yet due
+INV-2626,2026-11-16,High Plains Outdoors,2996.88,0.00 (resale exempt),Net 30,2026-12-16,,Open - not yet due
+INV-2627,2026-11-05,Mesa Verde Outfitters,5260.18,0.00 (resale exempt),Net 30,2026-12-05,,Open - not yet due
+INV-2628,2026-11-03,Copper Canyon Co-op,4810.08,0.00 (resale exempt),Net 30,2026-12-03,,Open - not yet due
+INV-2629,2026-11-02,High Plains Outdoors,3995.92,0.00 (resale exempt),Net 30,2026-12-02,2026-11-30,Paid
+INV-2630,2026-11-17,Lone Pine Provisions,4725.41,0.00 (resale exempt),Net 30,2026-12-17,,Open - not yet due
+INV-2631,2026-11-21,Mesa Verde Outfitters,3437.93,0.00 (resale exempt),Net 30,2026-12-21,,Open - not yet due
+INV-2632,2026-11-11,Red Rock Trailworks,1441.90,0.00 (resale exempt),Net 30,2026-12-11,,Open - not yet due
+INV-2633,2026-11-01,Lone Pine Provisions,3899.79,0.00 (resale exempt),Net 30,2026-12-01,,Open - not yet due
+INV-2634,2026-11-16,Cascade Camp Supply,1450.68,0.00 (resale exempt),Net 30,2026-12-16,,Open - not yet due
+INV-2635,2026-11-22,Cascade Camp Supply,3387.07,0.00 (resale exempt),Net 30,2026-12-22,,Open - not yet due
+INV-2636,2026-11-24,Bluebird Trading Post,5095.99,0.00 (resale exempt),Net 30,2026-12-24,,Open - not yet due

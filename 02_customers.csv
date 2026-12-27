@@ -1,0 +1,16 @@
+customer_id,customer_name,state,terms,resale_certificate_on_file,email
+C001,Ridgeline Outdoor Co,CO,Net 30,Y,ridgelineoutdoorco@example.com
+C002,Summit Peak Sports,CO,Net 30,Y,summitpeaksports@example.com
+C003,Bluebird Trading Post,WY,Net 30,Y,bluebirdtradingpos@example.com
+C004,Cascade Camp Supply,OR,Net 30,Y,cascadecampsupply@example.com
+C005,Front Range Gear Shop,CO,Net 30,N,frontrangegearshop@example.com
+C006,Mesa Verde Outfitters,UT,Net 30,Y,mesaverdeoutfitter@example.com
+C007,Pinecrest Adventure Store,MT,Net 30,Y,pinecrestadventure@example.com
+C008,Aspen Grove Mercantile,CO,Net 30,Y,aspengrovemercanti@example.com
+C009,High Plains Outdoors,NE,Net 30,Y,highplainsoutdoors@example.com
+C010,Copper Canyon Co-op,AZ,Net 30,Y,coppercanyoncoop@example.com
+C011,Timberline Supply,WA,Net 30,Y,timberlinesupply@example.com
+C012,Red Rock Trailworks,UT,Net 30,Y,redrocktrailworks@example.com
+C013,Juniper Hill Outfitters,NM,Net 30,Y,juniperhilloutfitt@example.com
+C014,Lone Pine Provisions,ID,Net 30,Y,lonepineprovisions@example.com
+C015,Granite State Camping,NH,Net 30,Y,granitestatecampin@example.com
