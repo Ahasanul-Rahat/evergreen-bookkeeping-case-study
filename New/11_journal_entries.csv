@@ -1,0 +1,45 @@
+je_id,date,account,debit,credit,memo
+JE-001,2026-09-30,Depreciation Expense,450.00,,Monthly depreciation
+JE-001,2026-09-30,Accumulated Depreciation,,450.00,Monthly depreciation
+JE-002,2026-09-30,Wages,1850.00,,Accrue unpaid payroll (month-end)
+JE-002,2026-09-30,Payroll Taxes,141.00,,Accrue unpaid payroll (month-end)
+JE-002,2026-09-30,Accrued Payroll,,1991.00,Accrue unpaid payroll (month-end)
+JE-003,2026-09-30,Term Loan Payable,828.00,,Loan payment split (categorize from bank feed)
+JE-003,2026-09-30,Interest Expense,322.00,,Loan payment split (categorize from bank feed)
+JE-003,2026-09-30,Loan payment (misc. expense),,1150.00,Loan payment split (categorize from bank feed)
+JE-004,2026-09-30,Owner's Draws,3500.00,,Reclass owner's draw booked as payroll
+JE-004,2026-09-30,Wages,,3500.00,Reclass owner's draw booked as payroll
+JE-005,2026-09-30,Owner's Draws,320.15,,Reclass personal card charges to owner's draws
+JE-005,2026-09-30,Office & Misc,,320.15,Reclass personal card charges to owner's draws
+JE-006,2026-10-31,Depreciation Expense,450.00,,Monthly depreciation
+JE-006,2026-10-31,Accumulated Depreciation,,450.00,Monthly depreciation
+JE-007,2026-10-31,Wages,1850.00,,Accrue unpaid payroll (month-end)
+JE-007,2026-10-31,Payroll Taxes,141.00,,Accrue unpaid payroll (month-end)
+JE-007,2026-10-31,Accrued Payroll,,1991.00,Accrue unpaid payroll (month-end)
+JE-008,2026-10-31,Term Loan Payable,834.00,,Loan payment split (categorize from bank feed)
+JE-008,2026-10-31,Interest Expense,316.00,,Loan payment split (categorize from bank feed)
+JE-008,2026-10-31,Loan payment (misc. expense),,1150.00,Loan payment split (categorize from bank feed)
+JE-009,2026-10-31,Owner's Draws,3500.00,,Reclass owner's draw booked as payroll
+JE-009,2026-10-31,Wages,,3500.00,Reclass owner's draw booked as payroll
+JE-010,2026-10-31,Owner's Draws,240.88,,Reclass personal card charges to owner's draws
+JE-010,2026-10-31,Office & Misc,,240.88,Reclass personal card charges to owner's draws
+JE-011,2026-11-30,Depreciation Expense,450.00,,Monthly depreciation
+JE-011,2026-11-30,Accumulated Depreciation,,450.00,Monthly depreciation
+JE-012,2026-11-30,Wages,1900.00,,Accrue unpaid payroll (month-end)
+JE-012,2026-11-30,Payroll Taxes,145.00,,Accrue unpaid payroll (month-end)
+JE-012,2026-11-30,Accrued Payroll,,2045.00,Accrue unpaid payroll (month-end)
+JE-013,2026-11-30,Term Loan Payable,840.00,,Loan payment split (categorize from bank feed)
+JE-013,2026-11-30,Interest Expense,310.00,,Loan payment split (categorize from bank feed)
+JE-013,2026-11-30,Loan payment (misc. expense),,1150.00,Loan payment split (categorize from bank feed)
+JE-014,2026-11-30,Owner's Draws,3500.00,,Reclass owner's draw booked as payroll
+JE-014,2026-11-30,Wages,,3500.00,Reclass owner's draw booked as payroll
+JE-015,2026-11-30,Owner's Draws,186.42,,Reclass personal card charges to owner's draws
+JE-015,2026-11-30,Office & Misc,,186.42,Reclass personal card charges to owner's draws
+JE-016,2026-10-31,Insurance,380.00,,Prepaid insurance amortization (premium paid 10/1)
+JE-016,2026-10-31,Prepaid Insurance,,380.00,Prepaid insurance amortization (premium paid 10/1)
+JE-017,2026-11-30,Insurance,380.00,,Prepaid insurance amortization
+JE-017,2026-11-30,Prepaid Insurance,,380.00,Prepaid insurance amortization
+JE-018,2026-11-30,Product Cost (COGS),41400.00,,Relieve inventory to COGS (Nov units sold)
+JE-018,2026-11-30,Inventory Asset,,41400.00,Relieve inventory to COGS (Nov units sold)
+JE-019,2026-11-30,Accounts Payable (A/P),18900.00,,Void duplicate bill SGW-4471
+JE-019,2026-11-30,Product Cost (COGS),,18900.00,Void duplicate bill SGW-4471
