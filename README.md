@@ -56,8 +56,7 @@ Previews generated from the sample data. Live QuickBooks Online / Xero screensho
 | Before | After |
 |---|---|
 | <img width="935" height="1210" alt="01_before_pl_bs_issues" src="https://github.com/user-attachments/assets/a645a48a-7e34-4a6c-a1e0-ce9904a33733" />
- | <img width="935" height="1210" alt="05_after_p01" src="https://github.com/user-attachments/assets/dfbf4bec-765e-4c30-bc15-b2b7c09b8482" />
- |
+ | <img width="935" height="1210" alt="05_after_p01" src="https://github.com/user-attachments/assets/dfbf4bec-765e-4c30-bc15-b2b7c09b8482" /> |
 
 <img width="935" height="1210" alt="02_bank_card_reconciliation" src="https://github.com/user-attachments/assets/d8a1bcb4-5cd5-421e-a3b7-2981cf27ea4b" />
 
